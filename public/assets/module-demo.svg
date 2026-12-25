@@ -1,8 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="ax-launch-art" viewBox="0 0 240 180" aria-hidden="true"><defs>
-<linearGradient id="lgL" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7fe0d0" stop-opacity=".25"/><stop offset="1" stop-color="#2bb3a0" stop-opacity=".75"/></linearGradient>
-<linearGradient id="lgS" x1="0" x2="1"><stop offset="0" stop-color="#ff6b8a"/><stop offset=".25" stop-color="#ffb35c"/><stop offset=".5" stop-color="#f4f16a"/><stop offset=".75" stop-color="#5fe0a0"/><stop offset="1" stop-color="#6f8cff"/></linearGradient></defs>
-<g class="ax-spin"><path d="M100 30h40M106 30v42L72 146a8 8 0 0 0 7 12h82a8 8 0 0 0 7-12l-34-74V30" fill="none" stroke="#cfe3ff" stroke-opacity=".7" stroke-width="3" stroke-linejoin="round"/>
-<path d="M88 118h64l13 28a6 6 0 0 1-5.5 8.5h-79A6 6 0 0 1 75 146Z" fill="url(#lgL)"/>
-<circle cx="108" cy="132" r="4" fill="#d8fff6" opacity=".7"/><circle cx="128" cy="140" r="3" fill="#d8fff6" opacity=".6"/><circle cx="118" cy="104" r="2.5" fill="#d8fff6" opacity=".5"/></g>
-<rect x="30" y="166" width="180" height="5" rx="2.5" fill="url(#lgS)" opacity=".85"/>
-<g fill="#0b0b0f"><rect x="62" y="165" width="2" height="7"/><rect x="104" y="165" width="2" height="7"/><rect x="150" y="165" width="2" height="7"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" aria-hidden="true"><defs>
+<linearGradient id="flLiquid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f6" stop-opacity=".28"/><stop offset="1" stop-color="#a1a1aa" stop-opacity=".14"/></linearGradient>
+<linearGradient id="flSpec" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#52525b"/><stop offset=".32" stop-color="#d4d4d8"/><stop offset=".55" stop-color="#ffffff"/><stop offset=".78" stop-color="#f5d08a"/><stop offset="1" stop-color="#52525b"/></linearGradient>
+</defs>
+<path d="M98 28h44M105 28v40L72 142a8 8 0 0 0 7 11.5h82a8 8 0 0 0 7-11.5L135 68V28" fill="none" stroke="#e4e4e7" stroke-opacity=".76" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M88 114h64l13 28a6 6 0 0 1-5.5 8.2h-79a6 6 0 0 1-5.5-8.2Z" fill="url(#flLiquid)" stroke="#ffffff" stroke-opacity=".22" stroke-width="1"/>
+<line x1="88" y1="114" x2="152" y2="114" stroke="#f5d08a" stroke-opacity=".75" stroke-width="1.4"/>
+<circle cx="109" cy="130" r="3.4" fill="#ffffff" opacity=".78"/>
+<circle cx="130" cy="137" r="2.6" fill="#f5d08a" opacity=".72"/>
+<circle cx="120" cy="100" r="2.2" fill="#d4d4d8" opacity=".55"/>
+<rect x="34" y="164" width="172" height="4" rx="2" fill="url(#flSpec)" opacity=".88"/>
+<g fill="#09090b"><rect x="68" y="163" width="2" height="6"/><rect x="108" y="163" width="2" height="6"/><rect x="154" y="163" width="2" height="6"/></g>
+</svg>

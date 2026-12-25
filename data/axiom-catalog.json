@@ -1,0 +1,1845 @@
+{
+"_note": "由 public/axiom/AXIOM_Lab.html 中 AXIOM.catalog() 导出：每种物质在三维模块里实际支持的图层。AXIOM_Lab.html 更新后需要重新导出。",
+"axiom_lab_sha256": "4970aff25dd5023a30c609957bf1aee34f3ce1522941aec99c9f02ecb2eab6c5",
+"layers": [
+{
+"id": "lone_pairs",
+"label": "中心孤电子对"
+},
+{
+"id": "angle",
+"label": "参考角度"
+},
+{
+"id": "labels",
+"label": "粒子图例"
+},
+{
+"id": "polarity",
+"label": "键的极性与分子的极性"
+},
+{
+"id": "hybrid",
+"label": "杂化轨道"
+},
+{
+"id": "sigma_pi",
+"label": "σ/π 键"
+},
+{
+"id": "overlap",
+"label": "成键方式"
+},
+{
+"id": "delocalized",
+"label": "大π键"
+},
+{
+"id": "boundary",
+"label": "晶胞边框"
+},
+{
+"id": "shared",
+"label": "均摊明细"
+},
+{
+"id": "neighbors",
+"label": "最近邻（配位）"
+},
+{
+"id": "lines",
+"label": "配位辅助线"
+},
+{
+"id": "range_2",
+"label": "观察范围 2×2×2"
+},
+{
+"id": "range_3",
+"label": "观察范围 3×3×3"
+},
+{
+"id": "projection_z",
+"label": "沿 z 轴投影"
+},
+{
+"id": "projection_diagonal",
+"label": "沿体对角线投影"
+},
+{
+"id": "axes",
+"label": "坐标轴"
+},
+{
+"id": "density",
+"label": "密度公式"
+},
+{
+"id": "contact",
+"label": "相切方向"
+},
+{
+"id": "bond_params",
+"label": "键参数"
+},
+{
+"id": "coordination",
+"label": "配位键"
+},
+{
+"id": "hbond",
+"label": "氢键"
+},
+{
+"id": "chiral",
+"label": "手性"
+},
+{
+"id": "bond_type",
+"label": "晶体类型"
+},
+{
+"id": "electron_gas",
+"label": "电子气"
+},
+{
+"id": "packing",
+"label": "空间利用率"
+},
+{
+"id": "ring",
+"label": "环"
+},
+{
+"id": "voids",
+"label": "空隙"
+},
+{
+"id": "field",
+"label": "电场"
+},
+{
+"id": "orbitals",
+"label": "原子轨道"
+},
+{
+"id": "orbital_box",
+"label": "轨道表示式"
+},
+{
+"id": "trend_ie",
+"label": "第一电离能"
+},
+{
+"id": "trend_en",
+"label": "电负性"
+},
+{
+"id": "trend_radius",
+"label": "原子半径"
+},
+{
+"id": "blocks",
+"label": "分区"
+}
+],
+"species": [
+{
+"id": "AX2",
+"label": "AX₂",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid"
+]
+},
+{
+"id": "AX3",
+"label": "AX₃",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid"
+]
+},
+{
+"id": "AX2E",
+"label": "AX₂E",
+"module": "vsepr",
+"layers": [
+"lone_pairs",
+"angle",
+"labels",
+"polarity",
+"hybrid"
+]
+},
+{
+"id": "AX4",
+"label": "AX₄",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid"
+]
+},
+{
+"id": "AX3E",
+"label": "AX₃E",
+"module": "vsepr",
+"layers": [
+"lone_pairs",
+"angle",
+"labels",
+"polarity",
+"hybrid"
+]
+},
+{
+"id": "AX2E2",
+"label": "AX₂E₂",
+"module": "vsepr",
+"layers": [
+"lone_pairs",
+"angle",
+"labels",
+"polarity",
+"hybrid"
+]
+},
+{
+"id": "CO2",
+"label": "CO₂",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized"
+]
+},
+{
+"id": "BF3",
+"label": "BF₃",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap"
+]
+},
+{
+"id": "CH4",
+"label": "CH₄",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized",
+"bond_params"
+]
+},
+{
+"id": "NH3",
+"label": "NH₃",
+"module": "vsepr",
+"layers": [
+"lone_pairs",
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized",
+"bond_params"
+]
+},
+{
+"id": "H2O",
+"label": "H₂O",
+"module": "vsepr",
+"layers": [
+"lone_pairs",
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized",
+"bond_params"
+]
+},
+{
+"id": "BeCl2",
+"label": "BeCl₂",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized"
+]
+},
+{
+"id": "SO2",
+"label": "SO₂",
+"module": "vsepr",
+"layers": [
+"lone_pairs",
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized"
+]
+},
+{
+"id": "SO3",
+"label": "SO₃",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized"
+]
+},
+{
+"id": "H2S",
+"label": "H₂S",
+"module": "vsepr",
+"layers": [
+"lone_pairs",
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized"
+]
+},
+{
+"id": "PCl3",
+"label": "PCl₃",
+"module": "vsepr",
+"layers": [
+"lone_pairs",
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized"
+]
+},
+{
+"id": "CCl4",
+"label": "CCl₄",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized"
+]
+},
+{
+"id": "C2H6",
+"label": "C₂H₆",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized",
+"bond_params"
+]
+},
+{
+"id": "C2H4",
+"label": "C₂H₄",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized",
+"bond_params"
+]
+},
+{
+"id": "C2H2",
+"label": "C₂H₂",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized",
+"bond_params"
+]
+},
+{
+"id": "O3",
+"label": "O₃",
+"module": "vsepr",
+"layers": [
+"lone_pairs",
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized"
+]
+},
+{
+"id": "C6H6",
+"label": "C₆H₆",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized"
+]
+},
+{
+"id": "NH4_1p",
+"label": "NH₄⁺",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized"
+]
+},
+{
+"id": "H3O_1p",
+"label": "H₃O⁺",
+"module": "vsepr",
+"layers": [
+"lone_pairs",
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized"
+]
+},
+{
+"id": "CO3_2m",
+"label": "CO₃²⁻",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized"
+]
+},
+{
+"id": "NO3_1m",
+"label": "NO₃⁻",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized"
+]
+},
+{
+"id": "NO2_1m",
+"label": "NO₂⁻",
+"module": "vsepr",
+"layers": [
+"lone_pairs",
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap",
+"delocalized"
+]
+},
+{
+"id": "SO4_2m",
+"label": "SO₄²⁻",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap"
+]
+},
+{
+"id": "SO3_2m",
+"label": "SO₃²⁻",
+"module": "vsepr",
+"layers": [
+"lone_pairs",
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap"
+]
+},
+{
+"id": "PO4_3m",
+"label": "PO₄³⁻",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap"
+]
+},
+{
+"id": "ClO3_1m",
+"label": "ClO₃⁻",
+"module": "vsepr",
+"layers": [
+"lone_pairs",
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap"
+]
+},
+{
+"id": "ClO4_1m",
+"label": "ClO₄⁻",
+"module": "vsepr",
+"layers": [
+"angle",
+"labels",
+"polarity",
+"hybrid",
+"sigma_pi",
+"overlap"
+]
+},
+{
+"id": "SC",
+"label": "简单立方",
+"module": "crystal",
+"layers": [
+"boundary",
+"labels",
+"shared",
+"neighbors",
+"lines",
+"range_2",
+"range_3",
+"projection_z",
+"projection_diagonal",
+"axes",
+"density",
+"contact",
+"bond_type",
+"electron_gas",
+"packing",
+"voids"
+]
+},
+{
+"id": "BCC",
+"label": "体心立方",
+"module": "crystal",
+"layers": [
+"boundary",
+"labels",
+"shared",
+"neighbors",
+"lines",
+"range_2",
+"range_3",
+"projection_z",
+"projection_diagonal",
+"axes",
+"density",
+"contact",
+"bond_type",
+"electron_gas",
+"packing"
+]
+},
+{
+"id": "FCC",
+"label": "面心立方",
+"module": "crystal",
+"layers": [
+"boundary",
+"labels",
+"shared",
+"neighbors",
+"lines",
+"range_2",
+"range_3",
+"projection_z",
+"projection_diagonal",
+"axes",
+"density",
+"contact",
+"bond_type",
+"electron_gas",
+"packing",
+"voids"
+]
+},
+{
+"id": "NaCl",
+"label": "NaCl 型结构",
+"module": "crystal",
+"layers": [
+"boundary",
+"labels",
+"shared",
+"neighbors",
+"lines",
+"range_2",
+"range_3",
+"projection_z",
+"projection_diagonal",
+"axes",
+"density",
+"contact",
+"bond_type",
+"voids"
+]
+},
+{
+"id": "CsCl",
+"label": "CsCl 型结构",
+"module": "crystal",
+"layers": [
+"boundary",
+"labels",
+"shared",
+"neighbors",
+"lines",
+"range_2",
+"range_3",
+"projection_z",
+"projection_diagonal",
+"axes",
+"density",
+"contact",
+"bond_type",
+"voids"
+]
+},
+{
+"id": "diamond",
+"label": "金刚石",
+"module": "crystal",
+"layers": [
+"boundary",
+"labels",
+"shared",
+"neighbors",
+"lines",
+"range_2",
+"range_3",
+"projection_z",
+"projection_diagonal",
+"axes",
+"density",
+"contact",
+"bond_type",
+"packing",
+"ring",
+"voids"
+]
+},
+{
+"id": "CaF2",
+"label": "CaF₂（萤石型）",
+"module": "crystal",
+"layers": [
+"boundary",
+"labels",
+"shared",
+"neighbors",
+"lines",
+"range_2",
+"range_3",
+"density",
+"contact",
+"bond_type",
+"voids"
+]
+},
+{
+"id": "ZnS",
+"label": "ZnS（闪锌矿型）",
+"module": "crystal",
+"layers": [
+"boundary",
+"labels",
+"shared",
+"neighbors",
+"lines",
+"range_2",
+"range_3",
+"density",
+"contact",
+"bond_type",
+"voids"
+]
+},
+{
+"id": "dryice",
+"label": "干冰",
+"module": "crystal",
+"layers": [
+"boundary",
+"labels",
+"shared",
+"neighbors",
+"lines",
+"range_2",
+"range_3",
+"density",
+"contact",
+"bond_type"
+]
+},
+{
+"id": "SiO2",
+"label": "SiO₂（理想化模型）",
+"module": "crystal",
+"layers": [
+"boundary",
+"labels",
+"shared",
+"neighbors",
+"lines",
+"range_2",
+"range_3",
+"density",
+"contact",
+"bond_type",
+"ring"
+]
+},
+{
+"id": "hcp",
+"label": "六方最密堆积",
+"module": "crystal",
+"layers": [
+"boundary",
+"labels",
+"shared",
+"neighbors",
+"lines",
+"range_2",
+"range_3",
+"density",
+"contact",
+"bond_type",
+"electron_gas",
+"packing"
+]
+},
+{
+"id": "graphite",
+"label": "石墨",
+"module": "crystal",
+"layers": [
+"boundary",
+"labels",
+"shared",
+"neighbors",
+"lines",
+"range_2",
+"range_3",
+"density",
+"contact",
+"bond_type",
+"ring"
+]
+},
+{
+"id": "V3Si",
+"label": "V₃Si（超导体，2026 辽宁卷）",
+"module": "crystal",
+"layers": [
+"boundary",
+"labels",
+"shared",
+"neighbors",
+"lines",
+"range_2",
+"range_3",
+"density",
+"contact",
+"bond_type"
+]
+},
+{
+"id": "LaBeH8",
+"label": "LaBeH₈（超导体，2026 河北卷）",
+"module": "crystal",
+"layers": [
+"boundary",
+"labels",
+"shared",
+"neighbors",
+"lines",
+"range_2",
+"range_3",
+"density",
+"contact"
+]
+},
+{
+"id": "demo_spectrum",
+"label": "原子光谱",
+"module": "demo",
+"layers": []
+},
+{
+"id": "demo_diagonal",
+"label": "对角线规则",
+"module": "demo",
+"layers": []
+},
+{
+"id": "demo_ir",
+"label": "红外光谱",
+"module": "demo",
+"layers": []
+},
+{
+"id": "demo_ms",
+"label": "质谱（甲苯）",
+"module": "demo",
+"layers": []
+},
+{
+"id": "demo_pka",
+"label": "羧酸的酸性",
+"module": "demo",
+"layers": []
+},
+{
+"id": "demo_plasma",
+"label": "等离子体",
+"module": "demo",
+"layers": [
+"field"
+]
+},
+{
+"id": "demo_liquid_crystal",
+"label": "液晶",
+"module": "demo",
+"layers": [
+"field"
+]
+},
+{
+"id": "demo_crystallize",
+"label": "获得晶体的三条途径（实验 3-1）",
+"module": "demo",
+"layers": []
+},
+{
+"id": "demo_sio2",
+"label": "晶体 SiO₂ 与非晶体 SiO₂",
+"module": "demo",
+"layers": []
+},
+{
+"id": "demo_xrd",
+"label": "X 射线衍射",
+"module": "demo",
+"layers": []
+},
+{
+"id": "demo_exp_3_2",
+"label": "实验 3-2",
+"module": "demo",
+"layers": []
+},
+{
+"id": "demo_exp_3_3",
+"label": "实验 3-3",
+"module": "demo",
+"layers": []
+},
+{
+"id": "demo_exp_3_4",
+"label": "实验 3-4",
+"module": "demo",
+"layers": []
+},
+{
+"id": "demo_exp_3_5",
+"label": "实验 3-5",
+"module": "demo",
+"layers": []
+},
+{
+"id": "demo_calixarene",
+"label": "杯酚分离 C₆₀ 和 C₇₀",
+"module": "demo",
+"layers": []
+},
+{
+"id": "demo_crown",
+"label": "冠醚识别碱金属离子",
+"module": "demo",
+"layers": []
+},
+{
+"id": "AX5",
+"label": "AX₅ 理想模型",
+"module": "vsepr",
+"layers": [
+"labels",
+"angle",
+"sigma_pi"
+]
+},
+{
+"id": "AX6",
+"label": "AX₆ 理想模型",
+"module": "vsepr",
+"layers": [
+"labels",
+"angle",
+"sigma_pi"
+]
+},
+{
+"id": "PCl5",
+"label": "五氯化磷 PCl₅",
+"module": "vsepr",
+"layers": [
+"labels",
+"angle",
+"sigma_pi",
+"polarity",
+"delocalized"
+]
+},
+{
+"id": "SF6",
+"label": "六氟化硫 SF₆",
+"module": "vsepr",
+"layers": [
+"labels",
+"angle",
+"sigma_pi",
+"polarity",
+"delocalized"
+]
+},
+{
+"id": "CuH2O4_2p",
+"label": "[Cu(H₂O)₄]²⁺",
+"module": "vsepr",
+"layers": [
+"labels",
+"sigma_pi",
+"coordination",
+"delocalized"
+]
+},
+{
+"id": "CuNH34_2p",
+"label": "[Cu(NH₃)₄]²⁺",
+"module": "vsepr",
+"layers": [
+"labels",
+"sigma_pi",
+"coordination",
+"delocalized"
+]
+},
+{
+"id": "AgNH32_1p",
+"label": "[Ag(NH₃)₂]⁺",
+"module": "vsepr",
+"layers": [
+"labels",
+"sigma_pi",
+"coordination",
+"delocalized"
+]
+},
+{
+"id": "HB_H2O_2",
+"label": "2 个水分子",
+"module": "vsepr",
+"layers": [
+"labels",
+"hbond"
+]
+},
+{
+"id": "HB_HF_3",
+"label": "3 个 HF 分子链",
+"module": "vsepr",
+"layers": [
+"labels",
+"hbond"
+]
+},
+{
+"id": "HB_NH3_H2O",
+"label": "NH₃ 与 H₂O",
+"module": "vsepr",
+"layers": [
+"labels",
+"hbond"
+]
+},
+{
+"id": "HB_CH3OH_H2O",
+"label": "1 个甲醇 + 2 个水分子",
+"module": "vsepr",
+"layers": [
+"labels",
+"hbond",
+"polarity"
+]
+},
+{
+"id": "ICE_5",
+"label": "冰的结构片段",
+"module": "vsepr",
+"layers": [
+"labels",
+"hbond"
+]
+},
+{
+"id": "CHIRAL_CHBrClF",
+"label": "CHBrClF 与它的镜像",
+"module": "vsepr",
+"layers": [
+"labels",
+"chiral"
+]
+},
+{
+"id": "CHIRAL_CHBrCl2",
+"label": "CHBrCl₂ 与它的镜像",
+"module": "vsepr",
+"layers": [
+"labels",
+"chiral"
+]
+},
+{
+"id": "ACID_HCOOH",
+"label": "甲酸（HCOOH）（理想化模型）",
+"module": "vsepr",
+"layers": [
+"labels",
+"polarity"
+]
+},
+{
+"id": "ACID_CH3COOH",
+"label": "乙酸（CH₃COOH）（理想化模型）",
+"module": "vsepr",
+"layers": [
+"labels",
+"polarity"
+]
+},
+{
+"id": "ACID_C2H5COOH",
+"label": "丙酸（C₂H₅COOH）（理想化模型）",
+"module": "vsepr",
+"layers": [
+"labels",
+"polarity"
+]
+},
+{
+"id": "ACID_CH2ClCOOH",
+"label": "氯乙酸（CH₂ClCOOH）（理想化模型）",
+"module": "vsepr",
+"layers": [
+"labels",
+"polarity"
+]
+},
+{
+"id": "ACID_CHCl2COOH",
+"label": "二氯乙酸（CHCl₂COOH）（理想化模型）",
+"module": "vsepr",
+"layers": [
+"labels",
+"polarity"
+]
+},
+{
+"id": "ACID_CCl3COOH",
+"label": "三氯乙酸（CCl₃COOH）（理想化模型）",
+"module": "vsepr",
+"layers": [
+"labels",
+"polarity"
+]
+},
+{
+"id": "ACID_CF3COOH",
+"label": "三氟乙酸（CF₃COOH）（理想化模型）",
+"module": "vsepr",
+"layers": [
+"labels",
+"polarity"
+]
+},
+{
+"id": "el_H",
+"label": "H 氢",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_He",
+"label": "He 氦",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Li",
+"label": "Li 锂",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Be",
+"label": "Be 铍",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_B",
+"label": "B 硼",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_C",
+"label": "C 碳",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_N",
+"label": "N 氮",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_O",
+"label": "O 氧",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_F",
+"label": "F 氟",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Ne",
+"label": "Ne 氖",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Na",
+"label": "Na 钠",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Mg",
+"label": "Mg 镁",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Al",
+"label": "Al 铝",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Si",
+"label": "Si 硅",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_P",
+"label": "P 磷",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_S",
+"label": "S 硫",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Cl",
+"label": "Cl 氯",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Ar",
+"label": "Ar 氩",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_K",
+"label": "K 钾",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Ca",
+"label": "Ca 钙",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Sc",
+"label": "Sc 钪",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Ti",
+"label": "Ti 钛",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_V",
+"label": "V 钒",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Cr",
+"label": "Cr 铬",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Mn",
+"label": "Mn 锰",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Fe",
+"label": "Fe 铁",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Co",
+"label": "Co 钴",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Ni",
+"label": "Ni 镍",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Cu",
+"label": "Cu 铜",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Zn",
+"label": "Zn 锌",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Ga",
+"label": "Ga 镓",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Ge",
+"label": "Ge 锗",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_As",
+"label": "As 砷",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Se",
+"label": "Se 硒",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Br",
+"label": "Br 溴",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "el_Kr",
+"label": "Kr 氪",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_Na_1p",
+"label": "Na⁺",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_Mg_2p",
+"label": "Mg²⁺",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_Al_3p",
+"label": "Al³⁺",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_O_2m",
+"label": "O²⁻",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_F_1m",
+"label": "F⁻",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_K_1p",
+"label": "K⁺",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_Ca_2p",
+"label": "Ca²⁺",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_S_2m",
+"label": "S²⁻",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_Cl_1m",
+"label": "Cl⁻",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_Cr_3p",
+"label": "Cr³⁺",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_Mn_2p",
+"label": "Mn²⁺",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_Fe_2p",
+"label": "Fe²⁺",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_Fe_3p",
+"label": "Fe³⁺",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_Cu_1p",
+"label": "Cu⁺",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_Cu_2p",
+"label": "Cu²⁺",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+},
+{
+"id": "ion_Zn_2p",
+"label": "Zn²⁺",
+"module": "atom",
+"layers": [
+"orbitals",
+"orbital_box",
+"trend_ie",
+"trend_en",
+"trend_radius",
+"blocks"
+]
+}
+]
+}

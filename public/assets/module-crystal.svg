@@ -1,8 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="ax-launch-art" viewBox="0 0 240 180" aria-hidden="true"><defs>
-<radialGradient id="lgG" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#c8ffe0"/><stop offset=".5" stop-color="#3ddc84"/><stop offset="1" stop-color="#127a43"/></radialGradient>
-<radialGradient id="lgP" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#ecdfff"/><stop offset=".5" stop-color="#a98bff"/><stop offset="1" stop-color="#4e3a9c"/></radialGradient></defs>
-<g class="ax-spin" stroke="#9cc4ff" stroke-opacity=".55" stroke-width="1.6" fill="none">
-<path d="M70 60 150 40 200 70 120 92Z M70 60V140 M150 40V120 M200 70V150 M120 92V172 M70 140 150 120 200 150 120 172Z"/>
-<path d="M135 66V146 M95 76 175 55 M160 96 95 116" stroke-dasharray="3 5" stroke-opacity=".3"/></g>
-<g class="ax-spin" fill="url(#lgG)"><circle cx="70" cy="60" r="10"/><circle cx="150" cy="40" r="9"/><circle cx="200" cy="70" r="10"/><circle cx="120" cy="92" r="11"/><circle cx="70" cy="140" r="10"/><circle cx="150" cy="120" r="9"/><circle cx="200" cy="150" r="10"/><circle cx="120" cy="172" r="11"/><circle cx="135" cy="106" r="11"/></g>
-<g class="ax-spin" fill="url(#lgP)"><circle cx="110" cy="50" r="8"/><circle cx="175" cy="55" r="8"/><circle cx="95" cy="76" r="9"/><circle cx="160" cy="81" r="9"/><circle cx="70" cy="100" r="8"/><circle cx="200" cy="110" r="8"/><circle cx="120" cy="132" r="9"/><circle cx="95" cy="156" r="8"/><circle cx="160" cy="161" r="8"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" aria-hidden="true"><defs>
+<radialGradient id="tiNode" cx="32%" cy="28%" r="72%"><stop offset="0" stop-color="#ffffff"/><stop offset=".4" stop-color="#d4d4dc"/><stop offset="1" stop-color="#27272e"/></radialGradient>
+<radialGradient id="tiGold" cx="32%" cy="28%" r="72%"><stop offset="0" stop-color="#fff8e6"/><stop offset=".45" stop-color="#f5d08a"/><stop offset="1" stop-color="#6b5224"/></radialGradient>
+</defs>
+<g stroke="#e4e4e7" stroke-opacity=".36" stroke-width="1.4" fill="none">
+<path d="M70 54 150 36 200 66 120 86Z M70 54V134 M150 36V116 M200 66V146 M120 86V166 M70 134 150 116 200 146 120 166Z"/>
+<path d="M135 61V141 M95 70 175 51 M160 91 95 111" stroke-dasharray="3 5" stroke-opacity=".25"/>
+</g>
+<g fill="url(#tiNode)">
+<circle cx="70" cy="54" r="9.5"/><circle cx="150" cy="36" r="8.5"/><circle cx="200" cy="66" r="9.5"/><circle cx="120" cy="86" r="10.5"/>
+<circle cx="70" cy="134" r="9.5"/><circle cx="150" cy="116" r="8.5"/><circle cx="200" cy="146" r="9.5"/><circle cx="120" cy="166" r="10.5"/>
+</g>
+<g fill="url(#tiGold)">
+<circle cx="135" cy="101" r="10"/><circle cx="110" cy="45" r="6.8"/><circle cx="175" cy="51" r="6.8"/><circle cx="95" cy="70" r="7.5"/>
+<circle cx="160" cy="76" r="7.5"/><circle cx="70" cy="94" r="6.8"/><circle cx="200" cy="106" r="6.8"/><circle cx="120" cy="126" r="7.5"/>
+</g></svg>

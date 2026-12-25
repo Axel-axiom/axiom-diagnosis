@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="ax-launch-art" viewBox="0 0 240 180" aria-hidden="true"><circle cx="120" cy="90" r="57" fill="#649bff" opacity=".2"/><ellipse cx="120" cy="90" rx="30" ry="72" fill="#bc9aff" opacity=".3"/><circle cx="120" cy="90" r="10" fill="#8db7ff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" aria-hidden="true"><defs>
+<radialGradient id="atGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffffff" stop-opacity=".20"/><stop offset=".6" stop-color="#d4d4d8" stop-opacity=".06"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient>
+<radialGradient id="atNuc" cx="32%" cy="28%" r="72%"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#e4e4e7"/><stop offset="1" stop-color="#3f3f46"/></radialGradient>
+</defs>
+<circle cx="120" cy="90" r="62" fill="url(#atGlow)"/>
+<g fill="none" stroke-width="1.35">
+<ellipse cx="120" cy="90" rx="66" ry="24" stroke="#f4f4f6" stroke-opacity=".55" transform="rotate(-28 120 90)"/>
+<ellipse cx="120" cy="90" rx="66" ry="24" stroke="#a1a1aa" stroke-opacity=".45" transform="rotate(28 120 90)"/>
+<ellipse cx="120" cy="90" rx="26" ry="68" stroke="#f5d08a" stroke-opacity=".46"/>
+</g>
+<circle cx="120" cy="90" r="11.5" fill="url(#atNuc)" stroke="#ffffff" stroke-opacity=".45" stroke-width="1"/>
+<circle cx="176" cy="60" r="3.4" fill="#ffffff"/>
+<circle cx="64" cy="120" r="3" fill="#f5d08a"/>
+<circle cx="120" cy="22" r="2.8" fill="#e4e4e7"/>
+</svg>

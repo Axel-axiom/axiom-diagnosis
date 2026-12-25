@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AXIOM Lab · 化学工业工艺三维数字孪生</title>
+  <style>html,body{margin:0;background:#040406;color:#f4f4f6}</style>
+  <link rel="stylesheet" href="./assets/app.bundle.css" />
+</head>
+<body>
+  <!-- Boot Intro -->
+  <div id="boot-overlay">
+    <div class="boot-brand">AXIOM LAB</div>
+    <div class="boot-title">化学工业工艺三维数字孪生</div>
+    <div class="boot-bar"><div class="boot-bar-fill"></div></div>
+  </div>
+
+  <!-- Three.js Canvas -->
+  <div id="viewport"></div>
+  <div class="vignette"></div>
+
+  <!-- Zen Exit -->
+  <button id="zen-hint">恢复界面</button>
+
+  <!-- HUD Layer -->
+  <div id="hud-layer">
+    <header class="top-bar">
+      <div class="brand-pill glass">
+        <span class="brand-dot"></span>
+        <span class="brand-name">AXIOM Lab</span>
+        <span class="brand-divider"></span>
+        <span class="brand-sub">工业工艺流程三维数字孪生</span>
+      </div>
+
+      <!-- Element Flow 3D Tracker (center-top pill bar) -->
+      <div class="tracker-bar glass" id="tracker-bar"></div>
+
+      <div class="top-actions">
+        <button class="icon-btn" id="btn-overview">全景</button>
+        <button class="icon-btn" id="btn-cam-alt">侧俯</button>
+        <button class="icon-btn" id="btn-orbit">旋转</button>
+        <button class="icon-btn" id="btn-play">暂停</button>
+        <button class="icon-btn" id="btn-toggle-drawer">解析</button>
+        <button class="icon-btn" id="btn-zen">纯净</button>
+      </div>
+    </header>
+
+    <!-- Active Element Flow Chain Banner (visible only when tracking a specific element) -->
+    <div class="track-chain-banner glass" id="track-chain-banner"></div>
+
+    <!-- Left Controls & Scope -->
+    <aside class="left-dock">
+      <div class="dock-card glass">
+        <div class="case-tag" id="case-tag">母型 01</div>
+        <div class="case-title" id="case-title">加载中…</div>
+        <div class="elem-chips" id="elem-chips"></div>
+        <div class="case-summary" id="case-summary"></div>
+      </div>
+
+      <div class="controls-card glass">
+        <div class="section-label">实时工况</div>
+        <div class="telemetry-grid" id="telemetry-grid"></div>
+
+        <div class="section-label" style="margin-top: 2px;">工艺调控</div>
+        <div id="controls-mount"></div>
+
+        <div class="scope-box">
+          <div class="scope-title">
+            <span id="scope-label">工艺曲线</span>
+            <span id="scope-sub" style="color: var(--accent-cyan);"></span>
+          </div>
+          <canvas id="scope-canvas"></canvas>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right Stage Analysis & Real-Exam Drill Drawer -->
+    <aside class="right-drawer glass" id="right-drawer">
+      <div class="right-drawer-header">
+        <div class="drawer-mode-switch">
+          <button class="mode-btn active" id="tab-mode-stage">工段解析</button>
+          <button class="mode-btn" id="tab-mode-drill">真题实战</button>
+        </div>
+        <button class="icon-btn" id="btn-close-drawer" style="padding: 4px 8px; font-size: 11px;">收起</button>
+      </div>
+
+      <!-- Mode 1: Stage Breakdown + Scoring Tips -->
+      <div class="drawer-panel" id="panel-stage">
+        <div class="stage-tabs" id="stage-tabs"></div>
+        <div class="right-drawer-body">
+          <div class="stage-heading" id="stage-heading"></div>
+          <div class="formula-card">
+            <div id="formula-main"></div>
+          </div>
+          <div class="point-list" id="point-list"></div>
+
+          <div class="scoring-section">
+            <div class="scoring-title">高考采分模板</div>
+            <div class="scoring-list" id="scoring-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mode 2: Real Gaokao Drills with 3D Live Error Reproduction -->
+      <div class="drawer-panel hidden" id="panel-drill">
+        <div class="drill-nav" id="drill-nav"></div>
+        <div class="right-drawer-body" id="drill-body"></div>
+      </div>
+    </aside>
+
+    <!-- Bottom 9-Line Selector -->
+    <nav class="bottom-nav glass" id="bottom-nav"></nav>
+  </div>
+
+  <script defer src="./assets/app.bundle.js"></script>
+</body>
+</html>

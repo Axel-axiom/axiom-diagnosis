@@ -8,13 +8,16 @@
   },
   "scripts": {
     "start": "node server.mjs",
-    "test": "node --test tests/api.test.mjs tests/v11.test.mjs tests/bridge.test.mjs tests/quota.test.mjs",
+    "test": "node --test tests/api.test.mjs tests/v11.test.mjs tests/bridge.test.mjs tests/quota.test.mjs tests/agent.test.mjs tests/sse.test.mjs tests/drill.test.mjs tests/tree020.test.mjs",
     "quality": "node tests/quality.mjs",
-    "build": "node build.mjs"
+    "build": "node build.mjs",
+    "build:tree": "node tree3d-src/build-tree.mjs",
+    "pack:standalone": "node pack-standalone.mjs"
   },
   "dependencies": {
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "three": "0.174.0"
   },
   "devDependencies": {
     "esbuild": "0.28.2"

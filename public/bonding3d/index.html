@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AXIOM Lab · 共价键轨道重叠 3D 量子演示</title>
+  <style>html,body{margin:0;background:#040406;color:#f4f4f6}</style>
+  <link rel="stylesheet" href="./assets/app.bundle.css" />
+</head>
+<body>
+  <div id="boot-overlay">
+    <div class="boot-brand">AXIOM LAB</div>
+    <div class="boot-title">σ 键与 π 键 · 量子轨道重叠 3D 实验室</div>
+    <div class="boot-bar"><div class="boot-bar-fill"></div></div>
+  </div>
+
+  <div id="viewport"></div>
+  <div class="vignette"></div>
+
+  <button id="zen-hint">恢复界面</button>
+
+  <div id="hud-layer">
+    <header class="top-bar">
+      <div class="brand-pill glass">
+        <span class="brand-dot"></span>
+        <span class="brand-name">AXIOM Lab</span>
+        <span class="brand-divider"></span>
+        <span class="brand-sub">共价键轨道重叠动态演示</span>
+      </div>
+
+      <div class="phase-legend glass">
+        <span class="legend-item"><span class="swatch pos"></span>波函数 + 相位</span>
+        <span class="legend-item"><span class="swatch neg"></span>波函数 − 相位</span>
+        <span class="legend-item"><span class="swatch ov"></span>相长重叠高密区</span>
+      </div>
+
+      <div class="top-actions">
+        <button class="icon-btn" id="btn-front">正视键轴</button>
+        <button class="icon-btn" id="btn-axial">沿轴俯视</button>
+        <button class="icon-btn" id="btn-orbit">旋转</button>
+        <button class="icon-btn" id="btn-play">暂停</button>
+        <button class="icon-btn" id="btn-drawer">解析</button>
+        <button class="icon-btn" id="btn-zen">纯净</button>
+      </div>
+    </header>
+
+    <!-- Left Controls & Physics Oscilloscope -->
+    <aside class="left-dock">
+      <div class="dock-card glass">
+        <div class="case-tag" id="mode-tag">01 · σ 键</div>
+        <div class="case-title" id="mode-title">加载中…</div>
+        <div class="case-summary" id="mode-summary"></div>
+      </div>
+
+      <div class="controls-card glass">
+        <div class="section-label">量子力学遥测</div>
+        <div class="telemetry-grid" id="telemetry-grid"></div>
+
+        <div class="section-label" style="margin-top: 2px;">实时操控</div>
+
+        <div class="sub-variant-row" id="sub-variant-row" style="display:none;"></div>
+
+        <div class="control-item">
+          <div class="control-header">
+            <span class="control-name" id="label-dist">核间距 R</span>
+            <span class="control-val" id="val-dist">1.34 Å</span>
+          </div>
+          <input type="range" id="slider-dist" min="0.58" max="3.40" step="0.02" value="1.28" />
+        </div>
+
+        <div class="control-item" id="control-twist-wrap">
+          <div class="control-header">
+            <span class="control-name" id="label-twist">绕键轴旋转角 θ</span>
+            <span class="control-val" id="val-twist">0°</span>
+          </div>
+          <input type="range" id="slider-twist" min="0" max="180" step="1" value="0" />
+          <div class="barrier-note" id="twist-barrier-hint"></div>
+        </div>
+
+        <div class="section-label" style="margin-top: 2px;">动态演进模式</div>
+        <div class="btn-seg-row">
+          <button class="seg-btn active" id="anim-approach">靠近成键</button>
+          <button class="seg-btn" id="anim-twist">自由旋转</button>
+          <button class="seg-btn" id="anim-none">静止</button>
+        </div>
+
+        <div class="section-label" style="margin-top: 2px;">图层透视</div>
+        <div class="toggle-grid">
+          <button class="chip-toggle on" id="tog-shells">轮廓等值面</button>
+          <button class="chip-toggle on" id="tog-nodal">镜面节面</button>
+          <button class="chip-toggle on" id="tog-sigma">显示 σ 键</button>
+          <button class="chip-toggle on" id="tog-pi">显示 π 键</button>
+        </div>
+
+        <div class="scope-box">
+          <div class="scope-head">
+            <div class="scope-tabs">
+              <button class="scope-tab active" id="scope-morse">势能 E(R)</button>
+              <button class="scope-tab" id="scope-torsion">旋转重叠 S(θ)</button>
+            </div>
+          </div>
+          <canvas id="scope-canvas"></canvas>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right Analysis Drawer -->
+    <aside class="right-drawer glass" id="right-drawer">
+      <div class="right-drawer-header">
+        <div class="right-drawer-title">
+          <span>成键本质解析</span>
+          <span class="badge-bond" id="drawer-badge">σ 键</span>
+        </div>
+        <button class="icon-btn" id="btn-close-drawer" style="padding: 4px 8px; font-size: 11px;">收起</button>
+      </div>
+
+      <div class="right-drawer-body">
+        <div class="formula-card">
+          <div id="formula-main"></div>
+        </div>
+        <div class="point-list" id="point-list"></div>
+
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>维度</th>
+              <th>σ 键（头碰头）</th>
+              <th>π 键（肩并肩）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>对称性</td><td>圆柱轴对称</td><td>镜面对称</td></tr>
+            <tr><td>重叠度</td><td>大，较牢固</td><td>较小，易断裂</td></tr>
+            <tr><td>旋转性</td><td>可自由旋转</td><td>不可旋转（90°断）</td></tr>
+            <tr><td>存在形式</td><td>可单独存在</td><td>仅存于重键中</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </aside>
+
+    <nav class="bottom-nav glass" id="bottom-nav"></nav>
+  </div>
+
+  <script defer src="./assets/app.bundle.js"></script>
+</body>
+</html>
