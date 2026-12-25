@@ -217,6 +217,6 @@ test('P0-09: standalone builder & tree source contain zero hardcoded user/cross-
     assert.ok(!src.includes('AXIOM_Lab_物有本末'), `External desktop tree path leaked in ${f}`);
   }
   const readme = await readFile(path.join(root, 'README.md'), 'utf8');
-  assert.match(readme, /匿名评审/, 'README.md must explicitly use anonymous review format');
-  assert.match(readme, /\|\s*队长\s*\|/, 'README.md role table must use anonymous role labels');
+  assert.match(readme, /AI 的使用与团队分工/, 'README.md must include AI usage and team role division section');
+  assert.match(readme, /\|\s*队长\s*\|/, 'README.md role table must use clean role labels');
 });
